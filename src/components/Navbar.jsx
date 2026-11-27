@@ -61,6 +61,8 @@ export default function Navbar() {
             </a>
             <a
               href={config.RESUME_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               download="Nimisha_Wargantiwar_Resume.pdf"
               className="flex items-center gap-2 px-4 py-2 bg-accent text-dark-900 rounded-lg font-semibold hover:bg-blue-400 transition-colors duration-300 btn-hover"
             >
@@ -116,6 +118,8 @@ export default function Navbar() {
                 </a>
                 <a
                   href={config.RESUME_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   download="Nimisha_Wargantiwar_Resume.pdf"
                   className="ml-auto flex items-center gap-2 px-3 py-2 bg-accent text-dark-900 rounded text-sm font-semibold hover:bg-blue-400 transition-colors duration-300"
                 >

@@ -10,7 +10,7 @@ export const config = {
   GITHUB_URL: "https://github.com/nimishaWargantiwar",
   LINKEDIN_URL: "https://www.linkedin.com/in/nimisha-wargantiwar-573119291/",
   EMAIL: "wnimisha20@gmail.com",
-  RESUME_URL: "https://drive.google.com/uc?export=download&id=1YmzoXecEPKd5nAQ1Np6bo0vNFLYEoNvW",
+  RESUME_URL: "/Nimisha_Wargantiwar_Resume.pdf",
 
   // Project Links
   PROJECTS: {

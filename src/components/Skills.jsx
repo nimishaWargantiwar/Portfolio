@@ -78,6 +78,8 @@ export default function Skills() {
       icon: Bot,
       skills: [
         "Antigravity",
+        "Claude Code",
+        "Cursor",
         "AI-Assisted Development",
         "AI-Assisted Code Refactoring",
         "Automated Test Scaffolding"
