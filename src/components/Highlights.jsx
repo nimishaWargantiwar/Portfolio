@@ -11,8 +11,8 @@ export default function Highlights() {
     },
     {
       id: 2,
-      value: "94.57%",
-      label: "Diploma Score",
+      value: "808",
+      label: "PharmaTrack Tests",
       icon: Code2,
     },
     {
@@ -23,7 +23,7 @@ export default function Highlights() {
     },
     {
       id: 4,
-      value: "3",
+      value: "4",
       label: "Major Projects",
       icon: Database,
     },
@@ -31,11 +31,15 @@ export default function Highlights() {
 
   const expertise = [
     "Full-Stack Development",
-    "AI / RAG",
-    "Docker",
-    "REST APIs",
-    "Microservices",
-    "Database Design"
+    "LLM Integration",
+    "RAG Systems",
+    "Java & Spring Boot",
+    "Python",
+    "React.js",
+    "Docker & Cloud Deployment",
+    "REST APIs & RBAC",
+    "TiDB Cloud & PostgreSQL",
+    "AI-Assisted Development"
   ];
 
   return (

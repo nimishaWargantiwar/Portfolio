@@ -27,7 +27,7 @@ export default function Navbar() {
           </a>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden lg:flex items-center space-x-6">
             {navLinks.map((link) => (
               <a
                 key={link.href}
@@ -40,7 +40,7 @@ export default function Navbar() {
           </div>
 
           {/* Social Icons & Resume Button (Desktop) */}
-          <div className="hidden md:flex items-center space-x-4">
+          <div className="hidden lg:flex items-center space-x-3">
             <a
               href={config.GITHUB_URL}
               target="_blank"
@@ -70,7 +70,7 @@ export default function Navbar() {
           </div>
 
           {/* Mobile Menu Button */}
-          <div className="md:hidden">
+          <div className="lg:hidden">
             <button
               onClick={toggleMenu}
               className="text-gray-400 hover:text-white transition-colors duration-300"
@@ -83,7 +83,7 @@ export default function Navbar() {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden pb-4">
+          <div className="lg:hidden pb-4">
             <div className="flex flex-col space-y-3">
               {navLinks.map((link) => (
                 <a

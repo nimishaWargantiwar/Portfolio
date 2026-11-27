@@ -14,12 +14,22 @@ export const config = {
 
   // Project Links
   PROJECTS: {
-    VAULTX: {
-      GITHUB_URL: "https://github.com/nimishaWargantiwar/VaulX",
+    PHARMATRACK: {
+      GITHUB_URL: "https://github.com/nimishaWargantiwar/Pharma-Track",
+      LIVE_URL: "https://pharma-track.pages.dev",
+      API_URL: "https://pharmatrack-backend-92pf.onrender.com",
+    },
+    DOCUMIND_AI: {
+      GITHUB_URL: "https://github.com/nimishaWargantiwar/DocuMind-Ai",
       LIVE_URL: "#",
     },
+    // Backward compatibility aliases
     CHAT_PDF: {
-      GITHUB_URL: "#",
+      GITHUB_URL: "https://github.com/nimishaWargantiwar/DocuMind-Ai",
+      LIVE_URL: "#",
+    },
+    VAULTX: {
+      GITHUB_URL: "https://github.com/nimishaWargantiwar/VaulX",
       LIVE_URL: "#",
     },
     CIE: {

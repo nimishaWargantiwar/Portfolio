@@ -13,7 +13,7 @@ export default function Footer() {
           <div>
             <h3 className="text-xl font-bold text-gradient mb-2">Nimisha Wargantiwar</h3>
             <p className="text-gray-400 text-sm">B.E. Information Technology | PICT</p>
-            <p className="text-gray-400 text-sm">Full-Stack Developer | AI/RAG Specialist</p>
+            <p className="text-gray-400 text-sm">Full-Stack Developer | AI Application Developer</p>
           </div>
 
           {/* Quick Links */}
@@ -23,6 +23,16 @@ export default function Footer() {
               <li>
                 <a href="#home" className="text-gray-400 hover:text-accent transition-colors duration-300">
                   Home
+                </a>
+              </li>
+              <li>
+                <a href="#about" className="text-gray-400 hover:text-accent transition-colors duration-300">
+                  About
+                </a>
+              </li>
+              <li>
+                <a href="#skills" className="text-gray-400 hover:text-accent transition-colors duration-300">
+                  Skills
                 </a>
               </li>
               <li>
